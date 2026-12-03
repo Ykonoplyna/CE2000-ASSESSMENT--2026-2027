@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<!-- Portfolio page - gallery with sidebar -->
+<html lang="en">
+<head>
+  <!-- meta tags -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Diana Lora Loon — model tests, portraits and art photography.">
+  <title>Diana Lora Loon | Portfolio</title>
+
+  <!-- bootstrap css (has to go before my own css) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <!-- bootstrap icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- google fonts + kyivtype for the name -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.cdnfonts.com/css/kyivtype-sans" rel="stylesheet">
+
+  <!-- my styles -->
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body class="portfolio-page">
+
+  <!-- menu button - only shows on smaller screens, opens the sidebar -->
+  <button class="btn portfolio-menu-btn d-lg-none" type="button"
+          data-bs-toggle="offcanvas" data-bs-target="#portfolioSidebar"
+          aria-controls="portfolioSidebar" aria-label="Open portfolio menu">
+    <i class="bi bi-list" aria-hidden="true"></i>
+  </button>
+
+  <!-- sidebar + gallery side by side -->
+  <div class="container-fluid p-0">
+    <div class="row g-0 min-vh-100">
+
+      <!-- ===== SIDEBAR - normal column on desktop, slide out menu on mobile (offcanvas) ===== -->
+      <aside class="col-lg-auto offcanvas-lg offcanvas-start sidebar" tabindex="-1"
+             id="portfolioSidebar" aria-labelledby="sidebarBrand">
+
+        <!-- close btn (mobile only) -->
+        <div class="offcanvas-header d-lg-none p-0 mb-3 justify-content-end">
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                  data-bs-target="#portfolioSidebar" aria-label="Close menu"></button>
+        </div>
+
+        <div class="offcanvas-body d-flex flex-column p-0">
+
+          <!-- name, goes back to home -->
+          <a href="index.html" class="brand-link align-self-start" id="sidebarBrand" aria-label="Diana Lora Loon — home">
+            <span class="brand-name">DIANA</span>
+            <span class="brand-name">LORA</span>
+            <span class="brand-name">LOON</span>
+          </a>
+
+          <!-- categories - data-bs-dismiss closes the menu on mobile after you pick one -->
+          <nav class="nav flex-column gap-2" aria-label="Portfolio categories">
+            <button type="button" class="nav-link sidebar-link active" data-section="model-test"
+                    data-bs-dismiss="offcanvas" data-bs-target="#portfolioSidebar">Model Test</button>
+            <button type="button" class="nav-link sidebar-link" data-section="portrait"
+                    data-bs-dismiss="offcanvas" data-bs-target="#portfolioSidebar">Portrait</button>
+            <button type="button" class="nav-link sidebar-link" data-section="art"
+                    data-bs-dismiss="offcanvas" data-bs-target="#portfolioSidebar">Art</button>
+          </nav>
+
+          <!-- bottom of sidebar -->
+          <div class="sidebar-footer mt-auto d-flex flex-column gap-3">
+            <hr class="sidebar-divider m-0">
+            <p class="mb-0">&copy; <span class="js-year">2026</span> | All rights reserved</p>
+            <div class="social-links social-links-light d-flex flex-wrap gap-3">
+              <a href="#" class="social-link" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+              <a href="mailto:loon4ikdi@gmail.com" class="social-link" aria-label="Email"><i class="bi bi-envelope" aria-hidden="true"></i></a>
+              <a href="#" class="social-link" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+      <!-- ===== GALLERY ===== -->
+      <main class="col portfolio-main">
+        <section class="portfolio-section" aria-labelledby="sectionTitle">
+
+          <!-- title changes when you pick a category -->
+          <div class="section-header mb-4">
+            <p class="section-label">Selected series</p>
+            <h1 class="section-title" id="sectionTitle">Model Test</h1>
+          </div>
+
+          <!-- photos get added here by portfolio.js -->
+          <div class="row row-cols-1 row-cols-md-2 g-3" id="portfolioGrid"></div>
+
+        </section>
+      </main>
+
+    </div>
+  </div>
+
+  <!-- ===== LIGHTBOX - bootstrap modal, portfolio.js puts the clicked photo in it ===== -->
+  <div class="modal fade lightbox" id="lightbox" tabindex="-1" aria-label="Full size photo" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <button type="button" class="btn-close btn-close-white lightbox-close" data-bs-dismiss="modal" aria-label="Close full size photo"></button>
+        <img id="lightboxImage" class="lightbox-img" src="" alt="">
+        <div class="modal-body lightbox-meta">
+          <strong id="lightboxLabel"></strong>
+          <p id="lightboxTitle" class="mb-0"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- scripts at the bottom so the page loads first -->
+  <!-- bootstrap js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <!-- my js -->
+  <script src="scripts/main.js"></script>
+  <!-- gallery js -->
+  <script src="scripts/portfolio.js"></script>
+</body>
+</html>

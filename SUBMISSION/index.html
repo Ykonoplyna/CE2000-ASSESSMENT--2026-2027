@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<!-- Home page -->
+<html lang="en">
+<head>
+  <!-- meta tags -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Diana Lora Loon — portrait, art and model test photographer based in Mannheim.">
+  <title>Diana Lora Loon — Photographer</title>
+
+  <!-- bootstrap css (has to go before my own css) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <!-- bootstrap icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- google fonts + kyivtype for the name -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.cdnfonts.com/css/kyivtype-sans" rel="stylesheet">
+
+  <!-- my styles -->
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<!-- scrollspy - underlines About in the nav when you scroll to it -->
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-root-margin="0px 0px -40%">
+
+  <!-- ===== HERO - background photo + name in the box ===== -->
+  <header id="hero" class="hero-section">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-frame">
+        <h1 class="hero-name">
+          <span>DIANA</span>
+          <span>LORA</span>
+          <span>LOON</span>
+        </h1>
+      </div>
+    </div>
+
+    <!-- arrow that scrolls down -->
+    <a href="#tagline" class="hero-scroll-arrow" aria-label="Scroll down">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <line x1="12" y1="4" x2="12" y2="18" stroke="white" stroke-width="1.2" stroke-linecap="round"/>
+        <polyline points="7,13 12,18 17,13" fill="none" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+  </header>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg sticky-top site-nav" id="mainNav" data-bs-theme="dark" aria-label="Main navigation">
+    <div class="container-fluid px-4 px-lg-5">
+      <span class="nav-line d-none d-lg-block" aria-hidden="true"></span>
+
+      <!-- hamburger for mobile -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- links -->
+      <div class="collapse navbar-collapse flex-lg-grow-0" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <span class="nav-line d-none d-lg-block" aria-hidden="true"></span>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ===== TAGLINE ===== -->
+    <section id="tagline" class="tagline-section text-center" aria-label="Tagline">
+      <div class="container">
+        <h2 class="tagline-text fade-in-up">AN AESTHETIC THAT ACHES INSIDE</h2>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT - photo on the left, text on the right ===== -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="row align-items-center g-5">
+
+          <!-- photo + outline behind it -->
+          <div class="col-lg-5">
+            <div class="about-image-wrap fade-in-up">
+              <img src="img/model-editorial-mood.jpg" alt="Diana Lora Loon — portrait photographer" class="about-img">
+              <div class="about-image-accent" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <!-- text -->
+          <div class="col-lg-6 offset-lg-1">
+            <div class="fade-in-up delay-2">
+              <p class="section-label mb-3">About</p>
+              <h2 class="about-heading">I BELIEVE EVERY FACE TELLS A UNIQUE STORY</h2>
+              <p class="about-text">Hi, I'm Diana, a portrait and art photographer specialising in expressive people photography and model test shoots.</p>
+              <p class="about-text">Whether it's a polished personal portrait, a conceptual fine art series, or fresh test images to elevate a model's book, I focus on natural light, genuine emotion, and strong composition to create images that stand out.</p>
+              <p class="about-text about-text-muted">Based in Mannheim. Open to studio, location, and creative collaborations.</p>
+              <a href="contact.html" class="btn btn-outline-light btn-brand rounded-pill mt-4">Get in Touch</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHAT I SHOOT - 3 cards ===== -->
+    <section id="services" class="services-section">
+      <div class="container">
+
+        <!-- heading -->
+        <div class="text-center mb-5 fade-in-up">
+          <h2 class="services-pill">What I Shoot</h2>
+          <p class="services-intro mx-auto mt-3">Tailored sessions designed to feel cinematic, honest, and professionally polished.</p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+
+          <!-- art -->
+          <div class="col-lg-4 col-md-6 fade-in-up">
+            <article class="card service-card h-100">
+              <div class="service-icon"><i class="bi bi-stars" aria-hidden="true"></i></div>
+              <h3 class="card-title service-title">Art</h3>
+              <p class="card-text service-text">Conceptual, fine art, and editorial portraits with a creative, artistic edge that goes beyond the conventional.</p>
+              <a href="portfolio.html#art" class="service-cta">View art portfolio <span aria-hidden="true">&rarr;</span></a>
+            </article>
+          </div>
+
+          <!-- portraits (dark one in the middle) -->
+          <div class="col-lg-4 col-md-6 fade-in-up delay-1">
+            <article class="card service-card service-card-featured h-100">
+              <div class="service-icon"><i class="bi bi-camera" aria-hidden="true"></i></div>
+              <h3 class="card-title service-title">Portraits</h3>
+              <p class="card-text service-text">Personal branding, headshots, family &amp; individual portraits that feel natural, genuine, and powerful.</p>
+              <a href="portfolio.html#portrait" class="service-cta">View portrait portfolio <span aria-hidden="true">&rarr;</span></a>
+            </article>
+          </div>
+
+          <!-- model test -->
+          <div class="col-lg-4 col-md-6 fade-in-up delay-2">
+            <article class="card service-card h-100">
+              <div class="service-icon"><i class="bi bi-person-bounding-box" aria-hidden="true"></i></div>
+              <h3 class="card-title service-title">Model Test</h3>
+              <p class="card-text service-text">Professional test shoots for new faces, signed models, and portfolio updates — clean beauty, editorial, and range-building images.</p>
+              <a href="portfolio.html#model-test" class="service-cta">View model portfolio <span aria-hidden="true">&rarr;</span></a>
+            </article>
+          </div>
+
+        </div>
+
+        <!-- button to portfolio -->
+        <div class="text-center mt-5 fade-in-up">
+          <a href="portfolio.html" class="btn btn-dark btn-brand rounded-pill">View Full Portfolio</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section id="testimonials" class="testimonials-section">
+      <div class="container">
+
+        <!-- heading -->
+        <div class="section-header text-center mb-5 fade-in-up">
+          <p class="section-label">Kind Words</p>
+          <h2 class="section-title">WHAT CLIENTS SAY</h2>
+        </div>
+
+        <div class="row g-4">
+
+          <div class="col-md-4 fade-in-up">
+            <figure class="testimonial-card h-100 mb-0">
+              <div class="quote-glyph" aria-hidden="true">&ldquo;</div>
+              <blockquote class="blockquote testimonial-text">
+                <p>Diana has an incredible eye for light and emotion. The portraits she captured for my personal branding were beyond what I imagined. Truly exceptional work.</p>
+              </blockquote>
+              <figcaption class="d-flex flex-column gap-1">
+                <span class="t-name">Sophie M.</span>
+                <span class="t-role">Brand Consultant</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="col-md-4 fade-in-up delay-1">
+            <figure class="testimonial-card h-100 mb-0">
+              <div class="quote-glyph" aria-hidden="true">&ldquo;</div>
+              <blockquote class="blockquote testimonial-text">
+                <p>My test shoot with Diana was the turning point in my modelling career. She made me feel at ease, and the results were absolutely stunning.</p>
+              </blockquote>
+              <figcaption class="d-flex flex-column gap-1">
+                <span class="t-name">Mia K.</span>
+                <span class="t-role">Model</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="col-md-4 fade-in-up delay-2">
+            <figure class="testimonial-card h-100 mb-0">
+              <div class="quote-glyph" aria-hidden="true">&ldquo;</div>
+              <blockquote class="blockquote testimonial-text">
+                <p>Working with Diana was a joy from start to finish. Her calm presence put everyone at ease, and the photos tell our story perfectly.</p>
+              </blockquote>
+              <figcaption class="d-flex flex-column gap-1">
+                <span class="t-name">Laura &amp; Jan</span>
+                <span class="t-role">Family Portrait Clients</span>
+              </figcaption>
+            </figure>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer text-center">
+    <div class="container d-flex flex-column align-items-center gap-4">
+      <p class="footer-label mb-0">Follow</p>
+
+      <!-- socials -->
+      <div class="social-links d-flex gap-4">
+        <a href="#" class="social-link" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+        <a href="mailto:loon4ikdi@gmail.com" class="social-link" aria-label="Email"><i class="bi bi-envelope" aria-hidden="true"></i></a>
+        <a href="#" class="social-link" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+      </div>
+
+      <div class="footer-divider" aria-hidden="true"></div>
+      <!-- year gets set in main.js -->
+      <p class="footer-copy mb-0">&copy; <span class="js-year">2026</span> Diana Lora Loon &nbsp;|&nbsp; All rights reserved</p>
+    </div>
+  </footer>
+
+  <!-- scripts at the bottom so the page loads first -->
+  <!-- bootstrap js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <!-- my js -->
+  <script src="scripts/main.js"></script>
+</body>
+</html>
