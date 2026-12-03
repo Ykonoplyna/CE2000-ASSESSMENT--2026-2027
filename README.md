@@ -7,15 +7,19 @@ Built with HTML, CSS, Bootstrap 5 and JavaScript.
 
 1. Open a terminal (Tools > Terminal) and go to the project folder:
 
+   ```
    cd ~/workspace/SUBMISSION
+   ```
 
 2. Start the server:
 
+   ```
    python3 -m http.server 8080
+   ```
 
 3. Open the site in the browser:
 
-   https://[your-box-name]-8080.codio.io
+   https://stuartharbor-podiummemo-8080.codio.io
 
 ## Pages
 
